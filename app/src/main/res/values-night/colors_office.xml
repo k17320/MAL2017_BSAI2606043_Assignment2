@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dark mode colours -->
+<resources>
+    <color name="employee_accent">#1D9E75</color>
+    <color name="employee_light">#0E3B30</color>
+    <color name="employee_dark">#A8EBD2</color>
+    <color name="manager_accent">#6F66D8</color>
+    <color name="manager_light">#2A2761</color>
+    <color name="manager_dark">#CECBF6</color>
+
+    <color name="office_surface">#121212</color>
+    <color name="office_header">#222222</color>
+    <color name="office_stroke">#3A3A3A</color>
+    <color name="office_text_primary">#EEEEEE</color>
+    <color name="office_text_secondary">#B0B0B0</color>
+    <color name="field_border">#555555</color>
+
+    <color name="danger">#F2877F</color>
+    <color name="danger_light">#3B1614</color>
+    <color name="danger_dark">#F5B5B0</color>
+
+    <color name="pill_green_bg">#0E3B30</color>
+    <color name="pill_green_fg">#A8EBD2</color>
+    <color name="pill_amber_bg">#4A3410</color>
+    <color name="pill_amber_fg">#F5D08F</color>
+    <color name="pill_red_bg">#3B1614</color>
+    <color name="pill_red_fg">#F5B5B0</color>
+    <color name="pill_grey_bg">#333333</color>
+    <color name="pill_grey_fg">#CCCCCC</color>
+</resources>
