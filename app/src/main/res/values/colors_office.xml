@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day colours. res/values-night/colors_office.xml overrides these in dark mode. -->
+<resources>
+    <!-- Role accents -->
+    <color name="employee_accent">#1D9E75</color>
+    <color name="employee_light">#E1F5EE</color>
+    <color name="employee_dark">#04342C</color>
+    <color name="manager_accent">#534AB7</color>
+    <color name="manager_light">#EEEDFE</color>
+    <color name="manager_dark">#26215C</color>
+
+    <!-- Surfaces and text -->
+    <color name="office_surface">#FFFFFF</color>
+    <color name="office_header">#F2F2F2</color>
+    <color name="office_stroke">#DDDDDD</color>
+    <color name="office_text_primary">#212121</color>
+    <color name="office_text_secondary">#616161</color>
+    <color name="field_border">#CCCCCC</color>
+
+    <!-- Errors -->
+    <color name="danger">#B42318</color>
+    <color name="danger_light">#FCEBEB</color>
+    <color name="danger_dark">#791F1F</color>
+
+    <!-- Status pills -->
+    <color name="pill_green_bg">#E1F5EE</color>
+    <color name="pill_green_fg">#085041</color>
+    <color name="pill_amber_bg">#FAEEDA</color>
+    <color name="pill_amber_fg">#633806</color>
+    <color name="pill_red_bg">#FCEBEB</color>
+    <color name="pill_red_fg">#791F1F</color>
+    <color name="pill_grey_bg">#EEEEEE</color>
+    <color name="pill_grey_fg">#424242</color>
+</resources>
