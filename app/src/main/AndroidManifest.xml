@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:name=".OfficeApp"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Shared Office Booking"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SharedOffice">
+
+        <activity
+            android:name=".ui.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.RegisterActivity" android:exported="false" />
+        <activity android:name=".ui.DashboardActivity" android:exported="false" />
+        <activity android:name=".ui.RoomListActivity" android:exported="false" />
+        <activity android:name=".ui.RequestBookingActivity" android:exported="false" />
+        <activity android:name=".ui.BookingConflictActivity" android:exported="false" />
+        <activity android:name=".ui.RequestSentActivity" android:exported="false" />
+        <activity android:name=".ui.MyBookingsActivity" android:exported="false" />
+        <activity android:name=".ui.RequestsActivity" android:exported="false" />
+
+        <!-- CRUD testing tools (separate from the shared office data) -->
+        <activity android:name=".ui.CrudHubActivity" android:exported="false" />
+        <activity android:name=".ui.CrudActivity" android:exported="false" />
+    </application>
+</manifest>

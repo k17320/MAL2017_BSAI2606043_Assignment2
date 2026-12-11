@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The coursework API is plain http. Allow that for this one server only; every other host stays https-only. -->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">10.240.72.28</domain>
+    </domain-config>
+</network-security-config>
