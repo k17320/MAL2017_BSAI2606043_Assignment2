@@ -57,11 +57,11 @@ Volley).
 
 ## 3. Test Accounts
 
-  Name    Role       Email                Password      Login button
+  Name            Role          Email                  Password         Login button
   ------- ---------- -------------------- ------------- -------------------
-  Sarah   Manager    manager@office.com   manager123    Log in (manager)
-  Ali     Employee   ali@office.com       password123   Log in (employee)
-  Mei     Employee   mei@office.com       password123   Log in (employee)
+  Sarah        Manager        manager@office.com     manager123       Log in (manager)
+  Ali          Employee       ali@office.com         password123      Log in (employee)
+  Mei          Employee       mei@office.com         password123      Log in (employee)
 
 -   The role button must match the account, otherwise login is refused.
 -   **Register:** on the login page tap **Not registered yet? Register
