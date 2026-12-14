@@ -57,13 +57,15 @@ Mei			|	Employee	|	mei@office.com		|	password123		|	Log in (employee)
 - Request booking for a room, with the room photo, then a confirmation screen (status Pending until a manager decides).
 - Booking conflict screen when the time is taken: it shows the clash, suggests the next free time and another free room, and lets you adjust the times.
 - My bookings: status of every booking. Cancel a Pending booking straight away, or request cancellation of an Approved one (the manager must approve it). Both ask for confirmation first.
+  
 **Manager**
 - Dashboard with the manager's own next booking, rooms booked/vacant now, a pending requests card and today's schedule.
 - Rooms (room status): all 7 rooms (5 meeting rooms, 2 seminar rooms) marked Booked or Vacant for a chosen time. Tap a booked room to see who booked it.
 - Book: book a room for yourself or on behalf of an employee. A manager booking is approved immediately.
 - Requests: a Booking tab and a Cancellation tab. Approve or reject (rejecting asks for confirmation). Approval re-checks for overlaps.
 - My booking: the manager's own bookings, with Cancel.
-**CRUD testing tools **(manager only, see section 6).
+  
+**CRUD testing tools **(manager only).
 **Both roles**
 - Role-based access enforced in code on every screen, not only by hiding buttons.
 - Overlap prevention: two approved bookings for the same room cannot overlap.
