@@ -9,8 +9,7 @@ import com.example.sharedoffice.util.DateTimeUtil;
 import com.example.sharedoffice.util.PasswordHasher;
 
 /**
- * Singleton SQLite helper. Creating the helper does not open the database; the first
- * getWritableDatabase() call does, so it is only ever called from the background thread.
+ * Singleton SQLite helper.
  */
 public class AppDatabaseHelper extends SQLiteOpenHelper {
     private static final String DB_NAME = "shared_office.db";
